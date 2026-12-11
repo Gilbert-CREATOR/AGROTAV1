@@ -1,6 +1,7 @@
 import { assetPath } from "@/utils/assetPath";
 "use client";
 
+import { assetPath } from "@/utils/assetPath";
 import Image from "next/image";
 import Link from "next/link";
 import { useState } from "react";
