@@ -1,3 +1,4 @@
+import { assetPath } from "@/utils/assetPath";
 import Image from "next/image";
 import Link from "next/link";
 import { COMPANY } from "@/data/company";
@@ -14,7 +15,7 @@ export function AboutPreviewSection() {
             />
             <div className="relative aspect-[4/5] overflow-hidden rounded-[28px] shadow-[0_24px_60px_rgba(24,51,38,.14)]">
               <Image
-                src="/images/cultivo.jpg"
+                src={assetPath("/images/cultivo.jpg")}
                 alt="Hileras de un cultivo verde en crecimiento"
                 fill
                 sizes="(min-width: 1024px) 40vw, 100vw"

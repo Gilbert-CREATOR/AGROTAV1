@@ -1,3 +1,4 @@
+import { assetPath } from "@/utils/assetPath";
 import Image from "next/image";
 import { COMPANY } from "@/data/company";
 
@@ -23,7 +24,7 @@ export function ValuePropositionSection() {
         <div className="grid lg:grid-cols-12">
           <div className="relative min-h-[260px] lg:col-span-5 lg:min-h-full">
             <Image
-              src="/images/suelo-planta.jpg"
+              src={assetPath("/images/suelo-planta.jpg")}
               alt="Plántulas en crecimiento"
               fill
               sizes="(min-width: 1024px) 40vw, 100vw"

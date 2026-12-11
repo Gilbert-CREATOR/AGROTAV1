@@ -1,3 +1,4 @@
+import { assetPath } from "@/utils/assetPath";
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
@@ -26,7 +27,7 @@ export default function NosotrosPage() {
 
         <section className="mx-auto grid max-w-7xl items-center gap-10 px-4 py-14 sm:px-6 sm:py-20 lg:grid-cols-2 lg:gap-16 lg:px-8">
           <div className="relative min-h-[330px] overflow-hidden rounded-[28px] sm:min-h-[480px]">
-            <Image src="/images/cultivo.jpg" alt="Cultivo agrícola en crecimiento" fill sizes="(min-width: 1024px) 50vw, 100vw" className="object-cover" />
+            <Image src={assetPath("/images/cultivo.jpg")} alt="Cultivo agrícola en crecimiento" fill sizes="(min-width: 1024px) 50vw, 100vw" className="object-cover" />
             <div className="absolute inset-0 bg-gradient-to-t from-[#183326]/55 via-transparent to-transparent" />
             <p className="absolute bottom-6 left-6 rounded-full border border-white/25 bg-[#183326]/75 px-4 py-2 text-xs font-bold text-white backdrop-blur-sm">Desde {COMPANY.foundedYear}</p>
           </div>

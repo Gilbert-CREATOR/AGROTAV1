@@ -1,3 +1,4 @@
+import { assetPath } from "@/utils/assetPath";
 "use client";
 
 import Image from "next/image";
@@ -32,7 +33,7 @@ export function Header() {
           className="flex shrink-0 items-center"
         >
           <Image
-            src="/images/logo-agrotav-v2.png"
+            src={assetPath("/images/logo-agrotav-v2.png")}
             alt="AGROTAV - Cultivando Resultados Positivos"
             width={240}
             height={95}

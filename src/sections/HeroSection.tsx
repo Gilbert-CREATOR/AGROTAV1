@@ -1,3 +1,4 @@
+import { assetPath } from "@/utils/assetPath";
 import Image from "next/image";
 import Link from "next/link";
 import { COMPANY } from "@/data/company";
@@ -7,7 +8,7 @@ export function HeroSection({ productCount }: { productCount: number }) {
   return (
     <section className="relative isolate flex min-h-[690px] overflow-hidden bg-[#183326] text-white sm:min-h-[740px] lg:min-h-[790px]">
       <Image
-        src="/images/surcos.jpg"
+        src={assetPath("/images/surcos.jpg")}
         alt="Surcos de cultivo agrícola"
         fill
         priority
