@@ -1,0 +1,4433 @@
+[
+  {
+    "id": 1,
+    "name": "12-24-12-3S 1ZN (100LIB)",
+    "presentation": "100LIB",
+    "categoryCode": 11,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 2,
+    "name": "15-15-15 1ZN F",
+    "presentation": "100LIB",
+    "categoryCode": 11,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 3,
+    "name": "ABOSAN WP 750GR",
+    "presentation": "750GR",
+    "categoryCode": 4,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 4,
+    "name": "ACIDO  BORICO 25KG",
+    "presentation": "25KG",
+    "categoryCode": 5,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 5,
+    "name": "ACROBAT MZ 69%-WP 750GR",
+    "presentation": "750GR",
+    "categoryCode": 4,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 6,
+    "name": "ACTIVE 30-30 GRAMOS",
+    "presentation": "GR",
+    "categoryCode": 13,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 7,
+    "name": "ADAM. ALBATROS 20SP LIT",
+    "presentation": "LT",
+    "categoryCode": 2,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 8,
+    "name": "AF OPTIMUS 1 LT",
+    "presentation": "LT",
+    "categoryCode": 13,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 9,
+    "name": "AGRISPON LT",
+    "presentation": "LT",
+    "categoryCode": 14,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 10,
+    "name": "AGUERRIDO 20SC LT",
+    "presentation": "LT",
+    "categoryCode": 2,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 11,
+    "name": "AJI DEMOND F1 100SEEDS",
+    "presentation": "SOBRE",
+    "categoryCode": 12,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 12,
+    "name": "ALEXINZ FMZ LT",
+    "presentation": "LT",
+    "categoryCode": 15,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 13,
+    "name": "AMISTAR TOP 32.5 SC LT",
+    "presentation": "LT",
+    "categoryCode": 4,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 14,
+    "name": "ANHUI GLIFOSATO 36 SL 5LT",
+    "presentation": "5LT",
+    "categoryCode": 3,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 15,
+    "name": "AZTROSTAR 50 WG-100GR",
+    "presentation": "GR",
+    "categoryCode": 4,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 16,
+    "name": "B.BACILLUS THURINGIENSIS 6.4 WP 1KG",
+    "presentation": "1KG",
+    "categoryCode": 2,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 17,
+    "name": "BACTER STOP 250GRS",
+    "presentation": "250GR",
+    "categoryCode": 8,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 18,
+    "name": "BACTOGAN 24 500 GRS",
+    "presentation": "500GR",
+    "categoryCode": 16,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 19,
+    "name": "BACTOGANG 24 1KG",
+    "presentation": "1KG",
+    "categoryCode": 16,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 20,
+    "name": "BANDEJA DE GERMINACION 105 HOYOS",
+    "presentation": "UND",
+    "categoryCode": 17,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 21,
+    "name": "BAYFOLAN FORTE LT",
+    "presentation": "LT",
+    "categoryCode": 6,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 22,
+    "name": "BENEVIA 10 OD 200CC",
+    "presentation": "200CC",
+    "categoryCode": 2,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 23,
+    "name": "BIOCONTROL CITREX LT",
+    "presentation": "LT",
+    "categoryCode": 2,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 24,
+    "name": "BIOFERT RAIZ LT",
+    "presentation": "LT",
+    "categoryCode": 20,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 25,
+    "name": "BIOFERT REPELL LT",
+    "presentation": "LT",
+    "categoryCode": 2,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 26,
+    "name": "BLINDER DUO 50CC",
+    "presentation": "500CC",
+    "categoryCode": 15,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 27,
+    "name": "BOQUILLA DE PULVERIZADOR DOBLE CURVA",
+    "presentation": "UND",
+    "categoryCode": 10,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 28,
+    "name": "BOQUILLA DE PULVERIZADOR TRIPLE CURVA",
+    "presentation": "UND",
+    "categoryCode": 10,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 29,
+    "name": "CACIQUE 420 SC LT",
+    "presentation": "LT",
+    "categoryCode": 4,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 30,
+    "name": "CALABAZA ARJUMA F1 1000 SEMILLAS",
+    "presentation": "SOBRE",
+    "categoryCode": 12,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 31,
+    "name": "CARGADOR DE BOMBA F16 PREMIUN",
+    "presentation": "UND",
+    "categoryCode": 10,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 32,
+    "name": "CINTA DE GOTEO CAL.6000 A 10CM 2000MT PASTILLA",
+    "presentation": "UND",
+    "categoryCode": 9,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 33,
+    "name": "COADY MAXICOVER 99.2 LT",
+    "presentation": "LT",
+    "categoryCode": 13,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 34,
+    "name": "COBRETHANE 61.WP 1KG",
+    "presentation": "SOBRE",
+    "categoryCode": 8,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 35,
+    "name": "COLISEO 5 WP 1KG",
+    "presentation": "1KG",
+    "categoryCode": 4,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 36,
+    "name": "CORONEL 1LT",
+    "presentation": "LT",
+    "categoryCode": 3,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 37,
+    "name": "CUSPIDE 20 SC 200CC",
+    "presentation": "200CC",
+    "categoryCode": 2,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 38,
+    "name": "CYROM-TOP 75WP",
+    "presentation": "SOBRE",
+    "categoryCode": 2,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 39,
+    "name": "DACOMAX 72 SC LT",
+    "presentation": "LT",
+    "categoryCode": 4,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 40,
+    "name": "DASH 34.9 EC LT",
+    "presentation": "LT",
+    "categoryCode": 13,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 41,
+    "name": "DIATOMIX 9KG",
+    "presentation": "KG",
+    "categoryCode": 6,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 42,
+    "name": "DOBERMAN 16 SC 1LT",
+    "presentation": "LT",
+    "categoryCode": 2,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 43,
+    "name": "DOWN PLUS 5.7 WG 100GR",
+    "presentation": "GR",
+    "categoryCode": 2,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 44,
+    "name": "DURIVO 30 SC 250CC",
+    "presentation": "250CC",
+    "categoryCode": 2,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 45,
+    "name": "RAINBOW BENOMIL 50 WP 500GR",
+    "presentation": "500GR",
+    "categoryCode": 4,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 46,
+    "name": "ESPANTO 30 SE 1LT",
+    "presentation": "LT",
+    "categoryCode": 7,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 47,
+    "name": "ESPANTO 30 SE 250CC",
+    "presentation": "250CC",
+    "categoryCode": 7,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 48,
+    "name": "EVEREX 1LT",
+    "presentation": "LT",
+    "categoryCode": 6,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 49,
+    "name": "FASTEN 18.6 SL 1LT",
+    "presentation": "LT",
+    "categoryCode": 13,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 50,
+    "name": "FERTIBIOL 1LT",
+    "presentation": "LT",
+    "categoryCode": 19,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 51,
+    "name": "FIAT NAPOLI27-ASPERSORA P/LIQUIDO 25 LT",
+    "presentation": "LT",
+    "categoryCode": 10,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 52,
+    "name": "FUNGIGRA SP 500GR",
+    "presentation": "500GR",
+    "categoryCode": 16,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 53,
+    "name": "GIBERLISANZ 10GR",
+    "presentation": "10GR",
+    "categoryCode": 22,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 54,
+    "name": "GREENZIT ZINC LT",
+    "presentation": "LT",
+    "categoryCode": 6,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 55,
+    "name": "HEBRA TOMATERA BLANCA 500GR",
+    "presentation": "500GR",
+    "categoryCode": 10,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 56,
+    "name": "HERBAPLUS 1LT",
+    "presentation": "LT",
+    "categoryCode": 3,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 57,
+    "name": "HERO 15 EC 1LT",
+    "presentation": "LT",
+    "categoryCode": 2,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 58,
+    "name": "HILO NEGRO TOMATERO 10LIB",
+    "presentation": "10LIB",
+    "categoryCode": 10,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 59,
+    "name": "ILUSTRE 1LT",
+    "presentation": "LT",
+    "categoryCode": 6,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 60,
+    "name": "INSEC. PRIMEACTIV 22 SC LT",
+    "presentation": "LT",
+    "categoryCode": 2,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 61,
+    "name": "INSEC. PRIME-ACTIV 28 ZC LT",
+    "presentation": "LT",
+    "categoryCode": 2,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 62,
+    "name": "INTREPID XT 36 SC 150ML",
+    "presentation": "150ML",
+    "categoryCode": 2,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 63,
+    "name": "IONGRO-CALCIO LT",
+    "presentation": "LT",
+    "categoryCode": 6,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 64,
+    "name": "IONGRO-COMPLEX  1LT",
+    "presentation": "LT",
+    "categoryCode": 6,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 65,
+    "name": "JMD DOPRAIN CAL.6000 A 10CM 3050 MTS (LABERINTO)",
+    "presentation": "UND",
+    "categoryCode": 9,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 66,
+    "name": "K-FOL 1KG",
+    "presentation": "KG",
+    "categoryCode": 6,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 67,
+    "name": "K-HUM 1LT",
+    "presentation": "LT",
+    "categoryCode": 19,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 68,
+    "name": "KARATE ZEON 5 CS 250ML",
+    "presentation": "250 ML",
+    "categoryCode": 2,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 69,
+    "name": "KIT COMPLETO BOMBA F16 PRIMIUM",
+    "presentation": "UND",
+    "categoryCode": 10,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 70,
+    "name": "KURE 69 WP 750GRS",
+    "presentation": "750GR",
+    "categoryCode": 4,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 71,
+    "name": "KUXAR LT",
+    "presentation": "LT",
+    "categoryCode": 2,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 72,
+    "name": "LANZA PREMIUM METAL CON BOQUILLA",
+    "presentation": "UND",
+    "categoryCode": 10,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 73,
+    "name": "LEKKER 15SC LT",
+    "presentation": "LT",
+    "categoryCode": 2,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 74,
+    "name": "MAP-BECTIN 1.8 EC 1LT",
+    "presentation": "LT",
+    "categoryCode": 7,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 75,
+    "name": "MAZOCLEAN 55SC LT",
+    "presentation": "LT",
+    "categoryCode": 3,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 76,
+    "name": "METALOSATE MULTIMINERAL 5LT",
+    "presentation": "5LT",
+    "categoryCode": 6,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 77,
+    "name": "MIDGET 45.74SC LT",
+    "presentation": "LT",
+    "categoryCode": 4,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 78,
+    "name": "MONBAND BALANCE NPK 18-18-18+1MG+ME EDTA 9.5KG",
+    "presentation": "10KG",
+    "categoryCode": 5,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 79,
+    "name": "MONBAND BALANCE NPK 18-18-18+1MG+ME EDTA 25KG",
+    "presentation": "25KG",
+    "categoryCode": 5,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 80,
+    "name": "MONBAND DESARROLLO NPK 30-10-10+1MG+ME EDTA 10 kg",
+    "presentation": "10KG",
+    "categoryCode": 5,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 81,
+    "name": "MONBAND INICIO NPK 15-30-15+1MG+TE EDTA 9.5KG",
+    "presentation": "10KG",
+    "categoryCode": 5,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 82,
+    "name": "MONSAI BIO",
+    "presentation": "LT",
+    "categoryCode": 2,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 83,
+    "name": "MURALLA DELTA 19 OD LT",
+    "presentation": "LT",
+    "categoryCode": 2,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 84,
+    "name": "NANO HUMIC 200GRS",
+    "presentation": "200GRS",
+    "categoryCode": 19,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 85,
+    "name": "NANO VIGORE 1GR",
+    "presentation": "GR",
+    "categoryCode": 14,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 86,
+    "name": "NANO ZINC 200GRS",
+    "presentation": "200GRS",
+    "categoryCode": 6,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 87,
+    "name": "NATURAL CAB 50GRS",
+    "presentation": "50GRS",
+    "categoryCode": 6,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 88,
+    "name": "NO-VIRUS",
+    "presentation": "UND",
+    "categoryCode": 15,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 89,
+    "name": "NORDOX 75 WG 250GRS",
+    "presentation": "250GR",
+    "categoryCode": 8,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 90,
+    "name": "OLIM 32.5SC",
+    "presentation": "LT",
+    "categoryCode": 4,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 91,
+    "name": "OXICOB MIX 53 WP LT",
+    "presentation": "LT",
+    "categoryCode": 8,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 92,
+    "name": "PARAQUAT 20 SL 1LT",
+    "presentation": "LT",
+    "categoryCode": 3,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 93,
+    "name": "PEGASUS 50 SC 250cc",
+    "presentation": "LT",
+    "categoryCode": 7,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 94,
+    "name": "PH LIBERATOR 20LT",
+    "presentation": "20LT",
+    "categoryCode": 19,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 95,
+    "name": "PIRATE 24 SC LT",
+    "presentation": "LT",
+    "categoryCode": 2,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 96,
+    "name": "PLAMTAR NITROGENO 25LIBS",
+    "presentation": "25LIBS",
+    "categoryCode": 5,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 97,
+    "name": "PLAMTAR POTASIO 25LIBS",
+    "presentation": "25LIBS",
+    "categoryCode": 5,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 98,
+    "name": "POLIQUEL CALCIO 1LT",
+    "presentation": "LT",
+    "categoryCode": 6,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 99,
+    "name": "PRIME LT",
+    "presentation": "LT",
+    "categoryCode": 1,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 100,
+    "name": "RAINBOW LAMBDA-CYHALOTHRIN+THIAMETHOXAM 24.7 1LT",
+    "presentation": "LT",
+    "categoryCode": 2,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 101,
+    "name": "RAIZAL 400 1KG",
+    "presentation": "1KG",
+    "categoryCode": 20,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 102,
+    "name": "SANDIA TRIP SUPREME LOQUITA",
+    "presentation": "SOBRE",
+    "categoryCode": 12,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 103,
+    "name": "ALGA 800 1KG",
+    "presentation": "1KG",
+    "categoryCode": 14,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 104,
+    "name": "SEROK 70W 250GR",
+    "presentation": "250GR",
+    "categoryCode": 2,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 105,
+    "name": "SOILCURE LT",
+    "presentation": "LT",
+    "categoryCode": 16,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 106,
+    "name": "SOILCURE  ENDO LT",
+    "presentation": "LT",
+    "categoryCode": 16,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 107,
+    "name": "STENDER EXTRA SP 10GRS",
+    "presentation": "10GR",
+    "categoryCode": 14,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 108,
+    "name": "STRIVER 50 SC LT",
+    "presentation": "LT",
+    "categoryCode": 4,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 109,
+    "name": "SULFATO DE POTASIO GRANULAR CFC 25KGRS",
+    "presentation": "25KG",
+    "categoryCode": 11,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 110,
+    "name": "SYNTE K LT",
+    "presentation": "LT",
+    "categoryCode": 6,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 111,
+    "name": "TABSIL 250 GRS",
+    "presentation": "250GR",
+    "categoryCode": 6,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 112,
+    "name": "TEL ACETAPRID 20 SP",
+    "presentation": "SOBRE",
+    "categoryCode": 2,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 113,
+    "name": "TEL CROP FOSETYL AL 80 WP 1KG",
+    "presentation": "KG",
+    "categoryCode": 4,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 114,
+    "name": "TEL CROP KASUGAMYCIN 4L-1LT",
+    "presentation": "LT",
+    "categoryCode": 8,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 115,
+    "name": "TEL CROP MEHOMYL SC",
+    "presentation": "SOBRE",
+    "categoryCode": 2,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 116,
+    "name": "TEL IMIDAPRID70 WG SC",
+    "presentation": "SOBRE",
+    "categoryCode": 2,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 117,
+    "name": "TEL TIAMETOXAM 100GRS",
+    "presentation": "100 GRS",
+    "categoryCode": 2,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 118,
+    "name": "TEMIBLE 250CC",
+    "presentation": "250 ML",
+    "categoryCode": 7,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 119,
+    "name": "TREAT 200GRS",
+    "presentation": "200GRS",
+    "categoryCode": 15,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 120,
+    "name": "TRINCHERA 15 SC LT",
+    "presentation": "LT",
+    "categoryCode": 2,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 121,
+    "name": "TRIPLE HOJA 1LT",
+    "presentation": "LT",
+    "categoryCode": 6,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 122,
+    "name": "UNION DE TBO A CINTA",
+    "presentation": "UND",
+    "categoryCode": 9,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 123,
+    "name": "VERTIMEC 1.8 EC LT",
+    "presentation": "LT",
+    "categoryCode": 7,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 124,
+    "name": "VIGORE 250GR",
+    "presentation": "SOBRE",
+    "categoryCode": 14,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 125,
+    "name": "VIGORE RAJA 250GR",
+    "presentation": "SOBRE",
+    "categoryCode": 16,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 126,
+    "name": "VORAZ DIAZINON 60 EC",
+    "presentation": "LT",
+    "categoryCode": 2,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 127,
+    "name": "VYDATE 24 SL LT",
+    "presentation": "LT",
+    "categoryCode": 21,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 128,
+    "name": "WIFOS 80 WP LT",
+    "presentation": "LT",
+    "categoryCode": 4,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 129,
+    "name": "WILONIL 72 SC LT",
+    "presentation": "LT",
+    "categoryCode": 4,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 130,
+    "name": "X PLENDOR LT",
+    "presentation": "LT",
+    "categoryCode": 14,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 131,
+    "name": "XTATIC 2SL KASUGAMICINA LT",
+    "presentation": "LT",
+    "categoryCode": 8,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 132,
+    "name": "ZATTA 24 SC 1LT",
+    "presentation": "LT",
+    "categoryCode": 7,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 133,
+    "name": "X PANSOR LT",
+    "presentation": "LT",
+    "categoryCode": 13,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 134,
+    "name": "ASPIRINA",
+    "presentation": "UND",
+    "categoryCode": 15,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 135,
+    "name": "RAINBOW ABAMECTIN LT",
+    "presentation": "LT",
+    "categoryCode": 7,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 136,
+    "name": "PARAQUAT 20 SL 5LT",
+    "presentation": "5LT",
+    "categoryCode": 3,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 137,
+    "name": "CONECTOR CINTA A CINTA 17MM",
+    "presentation": "UND",
+    "categoryCode": 9,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 138,
+    "name": "SULFATO DE MAGNESIO HEPTA 16%MGO 55 LB",
+    "presentation": "55 LB",
+    "categoryCode": 5,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 139,
+    "name": "SULFATO DE AMONIO CRISTALINO (SHENG SONG) 100LB",
+    "presentation": "100LIB",
+    "categoryCode": 5,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 140,
+    "name": "WIMECTIN FULL 5.7 SG 100GR",
+    "presentation": "100 GRS",
+    "categoryCode": 2,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 141,
+    "name": "HAIFA POLY-FEED GG 10-10-43 25KG",
+    "presentation": "25KG",
+    "categoryCode": 5,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 142,
+    "name": "NITRATO CALCIO 19%CA 55LB",
+    "presentation": "55 LB",
+    "categoryCode": 5,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 143,
+    "name": "M.A.P 25KG",
+    "presentation": "55 LB",
+    "categoryCode": 5,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 144,
+    "name": "GOTTA DRIP 6MIL (LABERINTO 10CM ROLL)2000MT",
+    "presentation": "UND",
+    "categoryCode": 9,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 145,
+    "name": "ROLLOS (I-PA) N/P (A-1.3mt/L-1200mt/ C-100) UDAD",
+    "presentation": "UND",
+    "categoryCode": 9,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 146,
+    "name": "BOMBA PANTERA DE BATERIA",
+    "presentation": "UND",
+    "categoryCode": 10,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 147,
+    "name": "HAIFA MULTI-K GG 25KG NITRATO DE POTASIO",
+    "presentation": "25KG",
+    "categoryCode": 5,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 148,
+    "name": "BIOZYME T.F. 1LT",
+    "presentation": "LT",
+    "categoryCode": 14,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 149,
+    "name": "POLIQUEL CALCIO+BORO 1LT",
+    "presentation": "LT",
+    "categoryCode": 6,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 150,
+    "name": "RIDOZEB 72 WP KG",
+    "presentation": "1KG",
+    "categoryCode": 4,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 151,
+    "name": "CIMOZEB 72 WP 500GR",
+    "presentation": "500GR",
+    "categoryCode": 4,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 152,
+    "name": "OPTITRON LT",
+    "presentation": "LT",
+    "categoryCode": 6,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 153,
+    "name": "DILBEK 15 SC 1LT",
+    "presentation": "LT",
+    "categoryCode": 2,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 154,
+    "name": "AGROSOL 77.8 SL LT",
+    "presentation": "LT",
+    "categoryCode": 14,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 155,
+    "name": "BIO-CORRECTOR 10KG",
+    "presentation": "10KG",
+    "categoryCode": 5,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 156,
+    "name": "OX ZINC (RAPIZINC) 20%Zn GR 110 LB",
+    "presentation": "110 LB",
+    "categoryCode": 11,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 157,
+    "name": "BRS-5 250ML",
+    "presentation": "250 ML",
+    "categoryCode": 14,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 158,
+    "name": "CEBOLLA ROXA BELLA",
+    "presentation": "UND",
+    "categoryCode": 12,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 159,
+    "name": "ANTRACOL 750 GR",
+    "presentation": "750GR",
+    "categoryCode": 4,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 160,
+    "name": "HAIFA CAL-MAG NITRATO DE CALCIO Y MAGNESIO",
+    "presentation": "25KG",
+    "categoryCode": 5,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 161,
+    "name": "NANTONG MANCOZEB 80 WP 900GR",
+    "presentation": "900GR",
+    "categoryCode": 4,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 162,
+    "name": "BIOKIM DIAZINON 50 EC LT",
+    "presentation": "LT",
+    "categoryCode": 2,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 163,
+    "name": "HEBEN DIAZINON 50 EC LT",
+    "presentation": "LT",
+    "categoryCode": 2,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 164,
+    "name": "HAIFA MAG 25KG NITRATO DE MAGNESIO",
+    "presentation": "25KG",
+    "categoryCode": 5,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 165,
+    "name": "EXALT 6 SC 500CC",
+    "presentation": "500CC",
+    "categoryCode": 2,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 166,
+    "name": "NITRATO DE CALCIO HELIOPATASSE 25 KG",
+    "presentation": "25KG",
+    "categoryCode": 5,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 167,
+    "name": "UREA 46%N GR",
+    "presentation": "100LIB",
+    "categoryCode": 11,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 168,
+    "name": "UREA PLUS N 46%N GR 100 LB",
+    "presentation": "25KG",
+    "categoryCode": 11,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 169,
+    "name": "NITRATO POTASIO CRIST 55 LB",
+    "presentation": "55 LB",
+    "categoryCode": 5,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 170,
+    "name": "HAIFA POLY-FEED GG 16-08-32+2MGO 25KG",
+    "presentation": "25KG",
+    "categoryCode": 5,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 171,
+    "name": "PIMIENTO HIBRIDO ARUBA F1",
+    "presentation": "S/25KS",
+    "categoryCode": 12,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 172,
+    "name": "ZAFIRO 425ME 1 LT",
+    "presentation": "LT",
+    "categoryCode": 4,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 173,
+    "name": "BATERIA 12AH",
+    "presentation": "UND",
+    "categoryCode": 10,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 174,
+    "name": "YUDULMIPRID EMAMECTIN SOBRE",
+    "presentation": "SOBRE",
+    "categoryCode": 2,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 175,
+    "name": "CABO ZINC (LITRO)",
+    "presentation": "LT",
+    "categoryCode": 6,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 176,
+    "name": "FERTILIZANTE INFOLEN N-MGO-S03",
+    "presentation": "20LT",
+    "categoryCode": 6,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 177,
+    "name": "SANDIA LA SUCESORA",
+    "presentation": "SOBRE",
+    "categoryCode": 12,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 178,
+    "name": "NIPOL SC 24 LT",
+    "presentation": "LT",
+    "categoryCode": 2,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 179,
+    "name": "NETTO 24 SC LT",
+    "presentation": "LT",
+    "categoryCode": 2,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 180,
+    "name": "YERBARROZ 33 EC LT",
+    "presentation": "LT",
+    "categoryCode": 3,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 181,
+    "name": "PEAT-SUSTRATE MKS1+5% PERL 275LT FDA",
+    "presentation": "FUNDA",
+    "categoryCode": 17,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 182,
+    "name": "PROTIFERT LMW 1 LT",
+    "presentation": "LT",
+    "categoryCode": 6,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 183,
+    "name": "JORNALERA DRIP 8MIL (PASTILLA) 20CC ROLLO)2300MT",
+    "presentation": "UND",
+    "categoryCode": 9,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 184,
+    "name": "AGROFEED SOLUB 15-5-30 + EM SACO 25KG",
+    "presentation": "25KG",
+    "categoryCode": 5,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 185,
+    "name": "BIOAX 24 SL LT",
+    "presentation": "LT",
+    "categoryCode": 14,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 186,
+    "name": "AMINO ACID 1 KG",
+    "presentation": "KG",
+    "categoryCode": 6,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 187,
+    "name": "FARFOS 48 EC LT",
+    "presentation": "LT",
+    "categoryCode": 2,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 188,
+    "name": "BELTANOL 500 CC",
+    "presentation": "500CC",
+    "categoryCode": 8,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 189,
+    "name": "PREVALOR LT",
+    "presentation": "LT",
+    "categoryCode": 4,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 190,
+    "name": "CLOSER PRO 200CC",
+    "presentation": "200CC",
+    "categoryCode": 2,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 191,
+    "name": "VRUS STOP",
+    "presentation": "UND",
+    "categoryCode": 15,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 192,
+    "name": "VIRUS STOP",
+    "presentation": "UND",
+    "categoryCode": 15,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 193,
+    "name": "TUQUAT 20 SL 20LT",
+    "presentation": "20LT",
+    "categoryCode": 3,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 194,
+    "name": "MONBAND DESARROLLO NPK 30-10-10+1MG 25KG",
+    "presentation": "25KG",
+    "categoryCode": 5,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 195,
+    "name": "SUPPOL 50WG (AZOXYSTROBIN) 100 GR",
+    "presentation": "100 GRS",
+    "categoryCode": 4,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 196,
+    "name": "YUDULLAPMETIN 1.8% LT",
+    "presentation": "LT",
+    "categoryCode": 7,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 197,
+    "name": "MONBAND INICIO NPK15-30-15-25GK",
+    "presentation": "25KG",
+    "categoryCode": 5,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 198,
+    "name": "MARFILBELLO FI(1000) UND",
+    "presentation": "SOBRE",
+    "categoryCode": 12,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 199,
+    "name": "AGROTIZON 72EC LT",
+    "presentation": "LT",
+    "categoryCode": 4,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 200,
+    "name": "ROLLO IPA 32X36( C-100) 1200MT",
+    "presentation": "UND",
+    "categoryCode": 9,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 201,
+    "name": "DAGA 25EC LT",
+    "presentation": "LT",
+    "categoryCode": 2,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 202,
+    "name": "COSMOPLAN BROTE LT",
+    "presentation": "LT",
+    "categoryCode": 6,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 203,
+    "name": "SANDIA MARBELLA F1 MIL SEMILLAS",
+    "presentation": "SOBRE",
+    "categoryCode": 12,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 204,
+    "name": "LECHOZA PASION RED 2500 SEMILLAS",
+    "presentation": "SOBRE",
+    "categoryCode": 12,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 205,
+    "name": "GOTTA DRIP 6MIL (LABERINTO 10CM ROLL)3050MT",
+    "presentation": "UND",
+    "categoryCode": 9,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 206,
+    "name": "FUSILADE 12.5 EC LT",
+    "presentation": "LT",
+    "categoryCode": 3,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 207,
+    "name": "MALUKO EXTRA 20SL 20LT",
+    "presentation": "20LT",
+    "categoryCode": 3,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 208,
+    "name": "NPK 15-15-15-7S (JM FERTILIZER)100LB",
+    "presentation": "FUNDA",
+    "categoryCode": 11,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 209,
+    "name": "PEROXIDO 20 LT",
+    "presentation": "20LT",
+    "categoryCode": 18,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 210,
+    "name": "ACTARA 25WG 100GM",
+    "presentation": "100 GRS",
+    "categoryCode": 2,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 211,
+    "name": "AGROBARRE 15EC LT",
+    "presentation": "LT",
+    "categoryCode": 3,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 212,
+    "name": "ALBATROS 20 SC LT",
+    "presentation": "LT",
+    "categoryCode": 2,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 213,
+    "name": "SEIZER 10EC LT",
+    "presentation": "LT",
+    "categoryCode": 2,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 214,
+    "name": "MARFILBELLO F1 (5000) UND",
+    "presentation": "SOBRE",
+    "categoryCode": 12,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 215,
+    "name": "AZUFERTIL 5E 50KG",
+    "presentation": "FUNDA",
+    "categoryCode": 11,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 216,
+    "name": "15-6-25-4S-100LB",
+    "presentation": "FUNDA",
+    "categoryCode": 11,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 217,
+    "name": "SOLUPOTASSE SULFATO DE POTASIO SOLUBLE DE 25 KG",
+    "presentation": "25KG",
+    "categoryCode": 5,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 218,
+    "name": "JMD DOPRAIN CAL.7000 A 10CM DE 2000MTS (PASTILLA)",
+    "presentation": "UND",
+    "categoryCode": 9,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 219,
+    "name": "TRIADA QUEL ZN KG",
+    "presentation": "KG",
+    "categoryCode": 5,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 220,
+    "name": "POTASIO PLUS 50 LT",
+    "presentation": "LT",
+    "categoryCode": 6,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 221,
+    "name": "MALUKO EXTRA 20 SL LT",
+    "presentation": "LT",
+    "categoryCode": 3,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 222,
+    "name": "REBROTE KG",
+    "presentation": "KG",
+    "categoryCode": 20,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 223,
+    "name": "NUTRIMAX PRODUCCION 12-03-43+ME 25 KG",
+    "presentation": "FUNDA",
+    "categoryCode": 5,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 224,
+    "name": "ADAPTADOR HEMBRA 3 PVC/50 UND",
+    "presentation": "UND",
+    "categoryCode": 9,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 225,
+    "name": "FILTRO ANILLA 3-120MSH 50 M3",
+    "presentation": "UND",
+    "categoryCode": 9,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 226,
+    "name": "SILICONEX 100DC",
+    "presentation": "UND",
+    "categoryCode": 13,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 227,
+    "name": "FLAK 20SL 5 LT",
+    "presentation": "GALON",
+    "categoryCode": 3,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 228,
+    "name": "CENTELLA 35,6 LT",
+    "presentation": "LT",
+    "categoryCode": 3,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 229,
+    "name": "ADHERENTE SYS 3SC LT",
+    "presentation": "LT",
+    "categoryCode": 13,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 230,
+    "name": "XPERTO GOLD 72 WP",
+    "presentation": "KG",
+    "categoryCode": 4,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 231,
+    "name": "SECUESTRO 72WP",
+    "presentation": "KG",
+    "categoryCode": 4,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 232,
+    "name": "BUGALU FARAON F1 1000 SEM",
+    "presentation": "SOBRE",
+    "categoryCode": 12,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 233,
+    "name": "TRIONEX LT",
+    "presentation": "LT",
+    "categoryCode": 13,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 234,
+    "name": "BENOMAX 50WP 500GR",
+    "presentation": "SOBRE",
+    "categoryCode": 4,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 235,
+    "name": "RIDOMIL GOLD 1KG",
+    "presentation": "KG",
+    "categoryCode": 4,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 236,
+    "name": "AGROHAO DIAZINON 60 EC LT",
+    "presentation": "LT",
+    "categoryCode": 2,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 237,
+    "name": "JMD MULCH 1200MTS LISO C100 A1.30",
+    "presentation": "UND",
+    "categoryCode": 9,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 238,
+    "name": "MASTERCOP 6.5 SL TL",
+    "presentation": "LT",
+    "categoryCode": 8,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 239,
+    "name": "IRRIFERT MICROS 10KG",
+    "presentation": "FUNDA",
+    "categoryCode": 5,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 240,
+    "name": "INCIPIO 500ML",
+    "presentation": "500CC",
+    "categoryCode": 2,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 241,
+    "name": "MALEVOLO 8 SC 250CC",
+    "presentation": "250CC",
+    "categoryCode": 2,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 242,
+    "name": "COCOLY NPK 15-03-05+GR 20KS",
+    "presentation": "UND",
+    "categoryCode": 11,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 243,
+    "name": "MELON HIBRIDO OVATION F1 S/15KS",
+    "presentation": "SOBRE",
+    "categoryCode": 12,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 244,
+    "name": "2-4-D 72SL LT",
+    "presentation": "LT",
+    "categoryCode": 3,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 245,
+    "name": "GEMINI 128 CELLS (BANDEJA DE GERMINACION 128 HOYOS)",
+    "presentation": "UND",
+    "categoryCode": 17,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 246,
+    "name": "ACARISTOP 50SC LT",
+    "presentation": "LT",
+    "categoryCode": 2,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 247,
+    "name": "GALIGAN 24 EC LT",
+    "presentation": "LT",
+    "categoryCode": 3,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 248,
+    "name": "MICROFERTIL 50KG",
+    "presentation": "50 KGS",
+    "categoryCode": 19,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 249,
+    "name": "JUNCO 10WP 250GM",
+    "presentation": "250GR",
+    "categoryCode": 3,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 250,
+    "name": "MULCH P/N52\"X1220 1.9 mt LISO sin per",
+    "presentation": "UND",
+    "categoryCode": 9,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 251,
+    "name": "HUMIPLEX 50G 20K",
+    "presentation": "UND",
+    "categoryCode": 11,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 252,
+    "name": "KELASOL ZINC LT",
+    "presentation": "LT",
+    "categoryCode": 6,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 253,
+    "name": "JABON POTASICO E/A LT",
+    "presentation": "LT",
+    "categoryCode": 2,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 254,
+    "name": "TURPEN 72.2 SL LT",
+    "presentation": "LT",
+    "categoryCode": 2,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 255,
+    "name": "HIDROCOB 50WP 2LB",
+    "presentation": "1KG",
+    "categoryCode": 8,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 256,
+    "name": "NESTA KAÑON 80WP(MANCOZED)",
+    "presentation": "900GR",
+    "categoryCode": 4,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 257,
+    "name": "SWAD 4 EC LT",
+    "presentation": "LT",
+    "categoryCode": 2,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 258,
+    "name": "METAPROPAMOCARB 25WP 500",
+    "presentation": "500GR",
+    "categoryCode": 4,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 259,
+    "name": "METHALONIL 75 WP 500GRS",
+    "presentation": "500GR",
+    "categoryCode": 4,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 260,
+    "name": "KUMULUS 80WP 1KG",
+    "presentation": "KG",
+    "categoryCode": 4,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 261,
+    "name": "SULFATO DE AMONIO GRANULAR  100LB",
+    "presentation": "FUNDA",
+    "categoryCode": 11,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 262,
+    "name": "AMISTAR XTRA 28SC 1LT",
+    "presentation": "LT",
+    "categoryCode": 4,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 263,
+    "name": "NANO HUMIC 600 GRS",
+    "presentation": "UND",
+    "categoryCode": 19,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 264,
+    "name": "SUPER ACTIV 28ZC LT",
+    "presentation": "LT",
+    "categoryCode": 2,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 265,
+    "name": "BELTANOL LT",
+    "presentation": "LT",
+    "categoryCode": 8,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 266,
+    "name": "ROLLO (IPA) NP (A-1.3MT/L-1200MT/C-70) UND",
+    "presentation": "UND",
+    "categoryCode": 9,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 267,
+    "name": "SANDIA RIVER SIDE 5M SEM",
+    "presentation": "UND",
+    "categoryCode": 12,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 268,
+    "name": "PLAMTAR FOSFORO 25KG",
+    "presentation": "25KG",
+    "categoryCode": 5,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 269,
+    "name": "AJI DEMOND F1 1000SEEDS",
+    "presentation": "SOBRE",
+    "categoryCode": 12,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 270,
+    "name": "PHYLLUM MAX F LT",
+    "presentation": "LT",
+    "categoryCode": 6,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 271,
+    "name": "GRO- MAGNESIO LT",
+    "presentation": "LT",
+    "categoryCode": 6,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 272,
+    "name": "BUJE DOBLE (K3707) UND",
+    "presentation": "UND",
+    "categoryCode": 10,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 273,
+    "name": "LANZA COMPLETA (8115)UND",
+    "presentation": "UND",
+    "categoryCode": 9,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 274,
+    "name": "VALVULA  DE DESCARGA SUPER-3(4320)UND",
+    "presentation": "UND",
+    "categoryCode": 9,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 275,
+    "name": "MANGUERA CON CONEXIONES (4427) UND",
+    "presentation": "UND",
+    "categoryCode": 9,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 276,
+    "name": "MOTOR BOMBA F16 BATERIA",
+    "presentation": "UND",
+    "categoryCode": 10,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 277,
+    "name": "ACELERADOR BOMBAF16",
+    "presentation": "UND",
+    "categoryCode": 10,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 278,
+    "name": "CORREA F16",
+    "presentation": "UND",
+    "categoryCode": 10,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 279,
+    "name": "TAKUMI 20WG 100GR",
+    "presentation": "GR",
+    "categoryCode": 2,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 280,
+    "name": "MALEVOLO 8SC LT",
+    "presentation": "LT",
+    "categoryCode": 2,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 281,
+    "name": "ALGAMAX 6000 100GR",
+    "presentation": "100 GRS",
+    "categoryCode": 14,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 282,
+    "name": "TERRIBLE 55EC LT",
+    "presentation": "LT",
+    "categoryCode": 2,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 283,
+    "name": "UREA  46-0-0 FN",
+    "presentation": "UND",
+    "categoryCode": 11,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 284,
+    "name": "DIPEL 5.4 WP 500GR",
+    "presentation": "500GR",
+    "categoryCode": 2,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 285,
+    "name": "INTREPID 24SC LT",
+    "presentation": "LT",
+    "categoryCode": 2,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 286,
+    "name": "EKOMENA 24SL LT",
+    "presentation": "LT",
+    "categoryCode": 21,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 287,
+    "name": "TEL CROP FUSION LT",
+    "presentation": "LT",
+    "categoryCode": 2,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 288,
+    "name": "ABAKOL 1.8 EC LT",
+    "presentation": "LT",
+    "categoryCode": 7,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 289,
+    "name": "YERBARROZ 33 EC 10 LT",
+    "presentation": "GALON",
+    "categoryCode": 3,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 290,
+    "name": "NUTRIMAX COMPLETO 20-20-20 +MG 25KG",
+    "presentation": "25KG",
+    "categoryCode": 5,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 291,
+    "name": "PLANTNURSE LT",
+    "presentation": "LT",
+    "categoryCode": 15,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 292,
+    "name": "ALICE 24SC LT",
+    "presentation": "LT",
+    "categoryCode": 2,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 293,
+    "name": "SULFATO POTASIO 52% CRIST 55 LB",
+    "presentation": "55 LB",
+    "categoryCode": 5,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 294,
+    "name": "SULFATO POTASIO 52% CRIST 55LB",
+    "presentation": "55 LB",
+    "categoryCode": 5,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 295,
+    "name": "ECO -BRIGER BIOFILL 25 SL LT",
+    "presentation": "LT",
+    "categoryCode": 16,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 296,
+    "name": "ACIDO FOSFORICO 35KG",
+    "presentation": "UND",
+    "categoryCode": 19,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 297,
+    "name": "DIESTRO 10SC LT",
+    "presentation": "LT",
+    "categoryCode": 2,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 298,
+    "name": "REGATE24 SL LT",
+    "presentation": "LT",
+    "categoryCode": 3,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 299,
+    "name": "NITRATO AMONIO 17% 55LB",
+    "presentation": "55 LB",
+    "categoryCode": 5,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 300,
+    "name": "FOSFATO MONOAMONICO 12-60-0 CRIST 55LB",
+    "presentation": "55 LB",
+    "categoryCode": 5,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 301,
+    "name": "FERTISOL 15-5-28-8S 1ZN 55LB",
+    "presentation": "55 LB",
+    "categoryCode": 5,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 302,
+    "name": "15-15-15-4S 100 LB",
+    "presentation": "LIB",
+    "categoryCode": 11,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 303,
+    "name": "BANDEJAS 200 HOYOS ENCERADAS",
+    "presentation": "UND",
+    "categoryCode": 17,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 304,
+    "name": "PLAMTAR MICRONUTRIENTES 25LB",
+    "presentation": "25KG",
+    "categoryCode": 5,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 305,
+    "name": "SCORE 5 LT",
+    "presentation": "GALON",
+    "categoryCode": 4,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 306,
+    "name": "BISAGRA 15 SL 20LT",
+    "presentation": "GALON",
+    "categoryCode": 3,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 307,
+    "name": "ROLLO (ipa ) N/P (1.3MT/L-1200MT)C-80",
+    "presentation": "UND",
+    "categoryCode": 9,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 308,
+    "name": "BANAFORCE 24EC LT",
+    "presentation": "LT",
+    "categoryCode": 4,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 309,
+    "name": "TEL CRO`FUSION 250ML",
+    "presentation": "250 ML",
+    "categoryCode": 2,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 310,
+    "name": "CALCIO BORO",
+    "presentation": "LT",
+    "categoryCode": 6,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 311,
+    "name": "BALANCER / e VALANCEADOR",
+    "presentation": "LT",
+    "categoryCode": 6,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 312,
+    "name": "AGAYU 33SC LT",
+    "presentation": "LT",
+    "categoryCode": 2,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 313,
+    "name": "BENGOL 5EW LT",
+    "presentation": "LT",
+    "categoryCode": 2,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 314,
+    "name": "TRIONEX 250 CC",
+    "presentation": "200CC",
+    "categoryCode": 13,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 315,
+    "name": "CUPRIMICINA 20SP",
+    "presentation": "UND",
+    "categoryCode": 8,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 316,
+    "name": "SLAM EC",
+    "presentation": "LT",
+    "categoryCode": 8,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 317,
+    "name": "ASPERJADORA MOTOR 4T",
+    "presentation": "UND",
+    "categoryCode": 10,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 318,
+    "name": "WILLOWOOOD OXAMIL 24SL LT",
+    "presentation": "LT",
+    "categoryCode": 21,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 319,
+    "name": "LATION 45 EC LT",
+    "presentation": "LT",
+    "categoryCode": 2,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 320,
+    "name": "FIAT CICLONE33 MOTOBOMBA 7HP",
+    "presentation": "UND",
+    "categoryCode": 10,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 321,
+    "name": "COSMOPLAN PRODUCCION",
+    "presentation": "LT",
+    "categoryCode": 6,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 322,
+    "name": "ROLLO (I-PA) N/P (A-130MT/ L-1200MT/C-70/PREP.TRESB. /H-30CM/ P-30CM) UDAD",
+    "presentation": "UND",
+    "categoryCode": 9,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 323,
+    "name": "FLAK 20 SL 20LT",
+    "presentation": "20LT",
+    "categoryCode": 3,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 324,
+    "name": "BANDEJA 128 HOYOS 1.5MM (XQB128A)",
+    "presentation": "UND",
+    "categoryCode": 17,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 325,
+    "name": "DEBOTO 70 WG 500GR",
+    "presentation": "500GR",
+    "categoryCode": 4,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 326,
+    "name": "AZTROSTAR PLUS 32.5SC LT",
+    "presentation": "LT",
+    "categoryCode": 4,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 327,
+    "name": "GEOMYCIN 200 GR",
+    "presentation": "200GRS",
+    "categoryCode": 8,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 328,
+    "name": "BORONED LT",
+    "presentation": "LT",
+    "categoryCode": 6,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 329,
+    "name": "DELTRIN 2.8EC LT",
+    "presentation": "LT",
+    "categoryCode": 2,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 330,
+    "name": "2-4-D RAINBOMINA 72SL 20LT",
+    "presentation": "20LT",
+    "categoryCode": 3,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 331,
+    "name": "APIO MONSTER 13",
+    "presentation": "SOBRE",
+    "categoryCode": 12,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 332,
+    "name": "15-6-25-4S+1ZN",
+    "presentation": "FUNDA",
+    "categoryCode": 11,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 333,
+    "name": "TEL PYARACLOSTROBIN 25% LT",
+    "presentation": "LT",
+    "categoryCode": 4,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 334,
+    "name": "BIOCONTROL NEEN LT",
+    "presentation": "LT",
+    "categoryCode": 2,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 335,
+    "name": "FOSFITAL EXTRA LT",
+    "presentation": "LT",
+    "categoryCode": 6,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 336,
+    "name": "FOSFITAL CALCIO LT",
+    "presentation": "LT",
+    "categoryCode": 6,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 337,
+    "name": "TERRAM F LT",
+    "presentation": "LT",
+    "categoryCode": 19,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 338,
+    "name": "AMONONED LT",
+    "presentation": "LT",
+    "categoryCode": 6,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 339,
+    "name": "RAYO 35.6 LT",
+    "presentation": "LT",
+    "categoryCode": 3,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 340,
+    "name": "PIKUAT20SL LT",
+    "presentation": "LT",
+    "categoryCode": 3,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 341,
+    "name": "TADOKEN LT",
+    "presentation": "LT",
+    "categoryCode": 3,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 342,
+    "name": "PIKUAT 20SL 5LT",
+    "presentation": "GALON",
+    "categoryCode": 3,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 343,
+    "name": "SERENADE LT",
+    "presentation": "LT",
+    "categoryCode": 16,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 344,
+    "name": "RAYO 35.6 (3.75 GL)",
+    "presentation": "GALON",
+    "categoryCode": 3,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 345,
+    "name": "SARAN NEGRO 5X100 35% SOMBRA",
+    "presentation": "UND",
+    "categoryCode": 17,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 346,
+    "name": "SARAN NEEGRO 5X50 35% SOMBRA",
+    "presentation": "UND",
+    "categoryCode": 17,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 347,
+    "name": "GLEECO PLUS LT",
+    "presentation": "LT",
+    "categoryCode": 14,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 348,
+    "name": "PILATUS",
+    "presentation": "LT",
+    "categoryCode": 19,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 349,
+    "name": "COMBA XTRA LT",
+    "presentation": "LT",
+    "categoryCode": 2,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 350,
+    "name": "ABATRAMAT",
+    "presentation": "LT",
+    "categoryCode": 2,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 351,
+    "name": "POLIQUEL MULTI LT",
+    "presentation": "LT",
+    "categoryCode": 6,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 352,
+    "name": "FOLTRON  PLUS LT",
+    "presentation": "LT",
+    "categoryCode": 6,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 353,
+    "name": "SULFATO AMONIO STD 100 LB FQ",
+    "presentation": "FUNDA",
+    "categoryCode": 11,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 354,
+    "name": "WIDABEN15EC  LT",
+    "presentation": "LT",
+    "categoryCode": 2,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 355,
+    "name": "ANHUI GLIFOSATO 36SL LT",
+    "presentation": "LT",
+    "categoryCode": 3,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 356,
+    "name": "ULTRAFOL 1 LT",
+    "presentation": "LT",
+    "categoryCode": 6,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 357,
+    "name": "CEBOLLA PRIMAVERA H222 I LB",
+    "presentation": "LIB",
+    "categoryCode": 12,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 358,
+    "name": "CEBOLLA PANTERA ROSA 1 LB",
+    "presentation": "LIB",
+    "categoryCode": 12,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 359,
+    "name": "SEAWEED BORON LT",
+    "presentation": "LT",
+    "categoryCode": 6,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 360,
+    "name": "MONBAND NPK 10-8-40 -25KG",
+    "presentation": "55 LB",
+    "categoryCode": 5,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 361,
+    "name": "K-TIONIC 1 LT",
+    "presentation": "LT",
+    "categoryCode": 19,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 362,
+    "name": "FLONEX MZ LT",
+    "presentation": "LT",
+    "categoryCode": 4,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 363,
+    "name": "HACHI HACHI 15EC 1LT",
+    "presentation": "LT",
+    "categoryCode": 2,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 364,
+    "name": "HUMICS -95",
+    "presentation": "LT",
+    "categoryCode": 19,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 365,
+    "name": "MECHERO 96 EC 1 LT",
+    "presentation": "LT",
+    "categoryCode": 3,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 366,
+    "name": "CATIN PLUS 45WP KG",
+    "presentation": "KG",
+    "categoryCode": 4,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 367,
+    "name": "BANDEJA 50 HOYOS",
+    "presentation": "UND",
+    "categoryCode": 12,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 368,
+    "name": "FULVICMAX 1KG",
+    "presentation": "KG",
+    "categoryCode": 19,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 369,
+    "name": "MARAVIS DUO",
+    "presentation": "LT",
+    "categoryCode": 4,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 370,
+    "name": "PRONE 50 WP KG",
+    "presentation": "KG",
+    "categoryCode": 4,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 371,
+    "name": "TIAGO GOLD 32.5 SC 1LT",
+    "presentation": "LT",
+    "categoryCode": 4,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 372,
+    "name": "METRIBUZIN 70 WG",
+    "presentation": "KG",
+    "categoryCode": 3,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 373,
+    "name": "SINKER AP PLUS 7.5 EC LT",
+    "presentation": "LT",
+    "categoryCode": 7,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 374,
+    "name": "SULFATO AMONIO 21% CRIST 55 LB",
+    "presentation": "55 LB",
+    "categoryCode": 5,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 375,
+    "name": "KOLKATA LT  15SC",
+    "presentation": "LT",
+    "categoryCode": 2,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 376,
+    "name": "VERLANDER 1.8 LT",
+    "presentation": "LT",
+    "categoryCode": 7,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 377,
+    "name": "NUTRIFERQUIDO 1 LB",
+    "presentation": "LIB",
+    "categoryCode": 6,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 378,
+    "name": "JORNALERA SPRAYER 16 LT",
+    "presentation": "UND",
+    "categoryCode": 10,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 379,
+    "name": "ECO MAGNESIO LT",
+    "presentation": "SOBRE",
+    "categoryCode": 6,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 380,
+    "name": "MULCH P/N52X1200-C 100M-32X 36CMS",
+    "presentation": "UND",
+    "categoryCode": 9,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 381,
+    "name": "PLAMTAR BALANCE NK 25 LB",
+    "presentation": "25LIBS",
+    "categoryCode": 5,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 382,
+    "name": "SMART MAGNESIO 500CC",
+    "presentation": "500CC",
+    "categoryCode": 6,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 383,
+    "name": "TUBO DE DESCARGA",
+    "presentation": "UND",
+    "categoryCode": 10,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 384,
+    "name": "DHARCAM 75 WP 750 GRS",
+    "presentation": "750GR",
+    "categoryCode": 4,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 385,
+    "name": "SANDIA SANGRIA F1",
+    "presentation": "SOBRE",
+    "categoryCode": 12,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 386,
+    "name": "TRAJE COMPLETO MD",
+    "presentation": "UND",
+    "categoryCode": 10,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 387,
+    "name": "BIOCLEAN LT",
+    "presentation": "LT",
+    "categoryCode": 8,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 388,
+    "name": "WOPROBEN 48 SL LT",
+    "presentation": "LT",
+    "categoryCode": 3,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 389,
+    "name": "JUDOKA GOLD",
+    "presentation": "LT",
+    "categoryCode": 2,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 390,
+    "name": "RATIMOR BLOQUES 5 G (500 GMS)",
+    "presentation": "SOBRE",
+    "categoryCode": 2,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 391,
+    "name": "FITOBOLIC 1 LT",
+    "presentation": "LT",
+    "categoryCode": 6,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 392,
+    "name": "SILIP 20  1LT",
+    "presentation": "LT",
+    "categoryCode": 6,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 393,
+    "name": "FOSFATO MONOPOTASICO 55LB",
+    "presentation": "FUNDA",
+    "categoryCode": 5,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 394,
+    "name": "MADRAS 50SC LT",
+    "presentation": "LT",
+    "categoryCode": 4,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 395,
+    "name": "EKO ALGEX",
+    "presentation": "UND",
+    "categoryCode": 14,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 396,
+    "name": "KAMIN 2 SL LT",
+    "presentation": "LT",
+    "categoryCode": 4,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 397,
+    "name": "KILOTON LT",
+    "presentation": "LT",
+    "categoryCode": 6,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 398,
+    "name": "AGROSOL 77.8 SL (250CC)",
+    "presentation": "250CC",
+    "categoryCode": 14,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 399,
+    "name": "ECO-BRINGER BIOFILL 25 SL LT",
+    "presentation": "LT",
+    "categoryCode": 16,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 400,
+    "name": "FUCOVITA",
+    "presentation": "LT",
+    "categoryCode": 15,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 401,
+    "name": "CONVEY",
+    "presentation": "200CC",
+    "categoryCode": 3,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 402,
+    "name": "DIMERCURE PLUS",
+    "presentation": "500GR",
+    "categoryCode": 4,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 403,
+    "name": "CONECTOR DE MANGUERA A CINTA",
+    "presentation": "UND",
+    "categoryCode": 9,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 404,
+    "name": "DC-CONECTOR INICIAL",
+    "presentation": "UND",
+    "categoryCode": 9,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 405,
+    "name": "REDUCCION POLIETILENO 90MM X 63MM",
+    "presentation": "UND",
+    "categoryCode": 9,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 406,
+    "name": "ADAPTADOR MACHO DE 75MM",
+    "presentation": "UND",
+    "categoryCode": 9,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 407,
+    "name": "UNION POLIETILENO 63 MM",
+    "presentation": "UND",
+    "categoryCode": 9,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 408,
+    "name": "VENTURY 2 PULGADAS",
+    "presentation": "UND",
+    "categoryCode": 9,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 409,
+    "name": "15-15-15+4s (AD) (45KG)",
+    "presentation": "UND",
+    "categoryCode": 11,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 410,
+    "name": "DOBERMAN 16SC 250CC",
+    "presentation": "250CC",
+    "categoryCode": 2,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 411,
+    "name": "METFAVER CIROMAZINA 80 WP",
+    "presentation": "SOBRE",
+    "categoryCode": 2,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 412,
+    "name": "MAXICOVER  99.2 L 20LT",
+    "presentation": "20LT",
+    "categoryCode": 13,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 413,
+    "name": "SULFATO AMONIO +HUIMICOS 25KG",
+    "presentation": "FUNDA",
+    "categoryCode": 11,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 414,
+    "name": "GREE ZIT CALCIO-BORO ZINC",
+    "presentation": "LT",
+    "categoryCode": 6,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 415,
+    "name": "RAINBOW DINOTEFURAN 20 SG",
+    "presentation": "250GR",
+    "categoryCode": 2,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 416,
+    "name": "ANALISIS DE SUELO",
+    "presentation": "UND",
+    "categoryCode": 9,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 417,
+    "name": "MONARCA 500 ML",
+    "presentation": "500CC",
+    "categoryCode": 2,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 418,
+    "name": "SURROUND WP 12.5 kg",
+    "presentation": "UND",
+    "categoryCode": 15,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 419,
+    "name": "SAPONIT LT",
+    "presentation": "LT",
+    "categoryCode": 13,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 420,
+    "name": "TECNIAMARILLO LT",
+    "presentation": "LT",
+    "categoryCode": 13,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 421,
+    "name": "COUPLING P/P 3 PVC /50 UND",
+    "presentation": "UND",
+    "categoryCode": 9,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 422,
+    "name": "HAIFA MKP FOSFATO MONOPOTASIO",
+    "presentation": "55 LB",
+    "categoryCode": 5,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 423,
+    "name": "AKABROW 30 SL LT",
+    "presentation": "LT",
+    "categoryCode": 2,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 424,
+    "name": "BRINGER TRIPZOUT 26.15 SL LT",
+    "presentation": "LT",
+    "categoryCode": 2,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 425,
+    "name": "WIPRONIL 20SL LT",
+    "presentation": "LT",
+    "categoryCode": 2,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 426,
+    "name": "BANASOLE 96 EC 3.5 LT",
+    "presentation": "LT",
+    "categoryCode": 13,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 427,
+    "name": "ROKA 30SC LT",
+    "presentation": "LT",
+    "categoryCode": 7,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 428,
+    "name": "BOMBA PRIMIUM F16",
+    "presentation": "UND",
+    "categoryCode": 10,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 429,
+    "name": "WIPRONIL 20 SC 100CC",
+    "presentation": "UND",
+    "categoryCode": 2,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 430,
+    "name": "METFAVER DICLORVOS 77.5 EC 100CC",
+    "presentation": "UND",
+    "categoryCode": 2,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 431,
+    "name": "BANASOLE 96EC LT",
+    "presentation": "LT",
+    "categoryCode": 13,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 432,
+    "name": "RAPIFOR 40SE 250 CC",
+    "presentation": "250CC",
+    "categoryCode": 2,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 433,
+    "name": "FERTINED DESARROLLO NPK 30-10-10+1MGO 25KG",
+    "presentation": "UND",
+    "categoryCode": 5,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 434,
+    "name": "SULFUREA 100LB",
+    "presentation": "FUNDA",
+    "categoryCode": 11,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 435,
+    "name": "MONBAND NPK10-8-40+1MGO 9.5KG",
+    "presentation": "FUNDA",
+    "categoryCode": 5,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 436,
+    "name": "CURACRON 50EC LT",
+    "presentation": "LT",
+    "categoryCode": 2,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 437,
+    "name": "KARATE ZEON 5 CSLT",
+    "presentation": "LT",
+    "categoryCode": 2,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 438,
+    "name": "TRAINER30 SE LT",
+    "presentation": "LT",
+    "categoryCode": 2,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 439,
+    "name": "RAPIFOR 40SE LT",
+    "presentation": "LT",
+    "categoryCode": 2,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 440,
+    "name": "PORFIA 12SC LT",
+    "presentation": "LT",
+    "categoryCode": 7,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 441,
+    "name": "VIOLENTO 20SL 20LT",
+    "presentation": "20LT",
+    "categoryCode": 3,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 442,
+    "name": "BACTER STOP 500 GRS",
+    "presentation": "500GR",
+    "categoryCode": 8,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 443,
+    "name": "AMANZEBAO 20SC LT",
+    "presentation": "LT",
+    "categoryCode": 4,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 444,
+    "name": "ALLANAO 40 SC (500ML)",
+    "presentation": "500CC",
+    "categoryCode": 2,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 445,
+    "name": "PLUTO 76WPN 500GRS",
+    "presentation": "500GR",
+    "categoryCode": 4,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 446,
+    "name": "JMD DOPRAIN CAL.8000 BLANCA",
+    "presentation": "SOBRE",
+    "categoryCode": 9,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 447,
+    "name": "VERTIMEC 1.8 EC 100CC",
+    "presentation": "UND",
+    "categoryCode": 7,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 448,
+    "name": "BIONEX LT",
+    "presentation": "LT",
+    "categoryCode": 4,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 449,
+    "name": "PEPTIRAM 5 1LT",
+    "presentation": "LT",
+    "categoryCode": 8,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 450,
+    "name": "RACHA 62 WG 500 GRAM",
+    "presentation": "500GR",
+    "categoryCode": 4,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 451,
+    "name": "CUPRIMICINA AGRICOLA 400GR",
+    "presentation": "UND",
+    "categoryCode": 8,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 452,
+    "name": "DANTOTSU 50WG",
+    "presentation": "50GRS",
+    "categoryCode": 2,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 453,
+    "name": "ACTYCY LT",
+    "presentation": "LT",
+    "categoryCode": 4,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 454,
+    "name": "DURIVO 30SC LT",
+    "presentation": "LT",
+    "categoryCode": 2,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 455,
+    "name": "SOGA DRIZA BLANCA",
+    "presentation": "PIES",
+    "categoryCode": 10,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 456,
+    "name": "PULVERIZADOR DE COMP 7.6 LT",
+    "presentation": "UND",
+    "categoryCode": 9,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 457,
+    "name": "AMANZEBAO PLUS 70SC 500CC",
+    "presentation": "500CC",
+    "categoryCode": 4,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 458,
+    "name": "RAINBOW SPINOSAD",
+    "presentation": "250CC",
+    "categoryCode": 2,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 459,
+    "name": "BALANCE MONORES",
+    "presentation": "KG",
+    "categoryCode": 6,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 460,
+    "name": "NATURSAL EXPRESS 20SL",
+    "presentation": "LT",
+    "categoryCode": 19,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 461,
+    "name": "VIOLENTO 20SL 5LT",
+    "presentation": "GALON",
+    "categoryCode": 3,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 462,
+    "name": "AGENTAO 30SC LT",
+    "presentation": "LT",
+    "categoryCode": 2,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 463,
+    "name": "FUGA 48 SL LT",
+    "presentation": "LT",
+    "categoryCode": 14,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 464,
+    "name": "LANZA DE 3 BOQUILLAS",
+    "presentation": "UND",
+    "categoryCode": 10,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 465,
+    "name": "EXTENCION DE LANZA",
+    "presentation": "UND",
+    "categoryCode": 10,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 466,
+    "name": "MANGUERA AMARIILA AGRICOLA",
+    "presentation": "UND",
+    "categoryCode": 10,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 467,
+    "name": "EKOFLOR 14.75SL",
+    "presentation": "LT",
+    "categoryCode": 14,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 468,
+    "name": "NIPOL 22.40SC 250CC",
+    "presentation": "250CC",
+    "categoryCode": 2,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 469,
+    "name": "AJI CUB HIB. KEY LARGO",
+    "presentation": "UND",
+    "categoryCode": 12,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 470,
+    "name": "FUMIGRAN DELTA",
+    "presentation": "UND",
+    "categoryCode": 1,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 471,
+    "name": "FORTAPHIT LT",
+    "presentation": "LT",
+    "categoryCode": 6,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 472,
+    "name": "TRIADA QUEL MG KG",
+    "presentation": "KG",
+    "categoryCode": 5,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 473,
+    "name": "SILCAMAG 20KG",
+    "presentation": "FUNDA",
+    "categoryCode": 5,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 474,
+    "name": "BELKA XTRA 79WP 500KG",
+    "presentation": "500GR",
+    "categoryCode": 4,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 475,
+    "name": "12-24-12 45 KG POLY",
+    "presentation": "KG",
+    "categoryCode": 11,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 476,
+    "name": "15-4-22-4-0.33-01.45KG",
+    "presentation": "SACO",
+    "categoryCode": 11,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 477,
+    "name": "FOSFATO MONOPOTASICO(MKP) HELIOPOTASE 25 KG SOLUBLE",
+    "presentation": "25KG",
+    "categoryCode": 5,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 478,
+    "name": "MANEA 30 SC",
+    "presentation": "LT",
+    "categoryCode": 4,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 479,
+    "name": "CORVO 6.4 WP 1KG",
+    "presentation": "KG",
+    "categoryCode": 2,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 480,
+    "name": "OBERON SPEDD LT",
+    "presentation": "LT",
+    "categoryCode": 7,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 481,
+    "name": "FORQUELAT 1KG",
+    "presentation": "KG",
+    "categoryCode": 6,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 482,
+    "name": "TUMBADOR LT",
+    "presentation": "LT",
+    "categoryCode": 2,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 483,
+    "name": "ALEXIN COP FOSFITO LT",
+    "presentation": "LT",
+    "categoryCode": 15,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 484,
+    "name": "12-10-25  45kg",
+    "presentation": "SACO",
+    "categoryCode": 11,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 485,
+    "name": "15-15-15 45kg poly",
+    "presentation": "SACO",
+    "categoryCode": 11,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 486,
+    "name": "SUSTRATO DE TURBA 300LT",
+    "presentation": "UND",
+    "categoryCode": 17,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 487,
+    "name": "BOMBA ESTACIONARIA 7.5 HP",
+    "presentation": "UND",
+    "categoryCode": 9,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 488,
+    "name": "NUTRILLON ENGORDE LT",
+    "presentation": "LT",
+    "categoryCode": 6,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 489,
+    "name": "UREA NUTASUL PLUS FERTI X, 45.36 KG",
+    "presentation": "UND",
+    "categoryCode": 11,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 490,
+    "name": "SULFEX POLY 45 KG",
+    "presentation": "SACO",
+    "categoryCode": 11,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 491,
+    "name": "SYS MENORES 46 KG",
+    "presentation": "SACO",
+    "categoryCode": 16,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 492,
+    "name": "ENGEO 24.7 SC 100CC",
+    "presentation": "UND",
+    "categoryCode": 7,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 493,
+    "name": "CHOKER 20SC",
+    "presentation": "LT",
+    "categoryCode": 2,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 494,
+    "name": "MALODON 45EC",
+    "presentation": "LT",
+    "categoryCode": 2,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 495,
+    "name": "AMINIC30 1 LT",
+    "presentation": "LT",
+    "categoryCode": 6,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 496,
+    "name": "ALGAMAX 6000 KG",
+    "presentation": "KG",
+    "categoryCode": 14,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 497,
+    "name": "LAMDEX 5EC LT",
+    "presentation": "LT",
+    "categoryCode": 2,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 498,
+    "name": "PULVERIZADOR DORSAL 20 LT",
+    "presentation": "UND",
+    "categoryCode": 9,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 499,
+    "name": "CAMPANAS PARA HERBICIDAS",
+    "presentation": "UND",
+    "categoryCode": 9,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 500,
+    "name": "LOMBARDI 50WP 500GR",
+    "presentation": "500GR",
+    "categoryCode": 4,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 501,
+    "name": "AMISTAR 50 WG 100 GR",
+    "presentation": "100 GRS",
+    "categoryCode": 4,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 502,
+    "name": "FURY PLUS 15 EC LT",
+    "presentation": "LT",
+    "categoryCode": 4,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 503,
+    "name": "NUTRIMAX ESPECIAL 25-5-20+2MMGO 25 KG",
+    "presentation": "25KG",
+    "categoryCode": 5,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 504,
+    "name": "FITOSTRONG 87.6 LT",
+    "presentation": "LT",
+    "categoryCode": 14,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 505,
+    "name": "BOMBA GANA-SPRAYER 16LTS",
+    "presentation": "UND",
+    "categoryCode": 9,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 506,
+    "name": "CASIO 50SC LT",
+    "presentation": "LT",
+    "categoryCode": 4,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 507,
+    "name": "INCIPIO 20 SC 100ML",
+    "presentation": "UND",
+    "categoryCode": 2,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 508,
+    "name": "BIO-CORRECTOR 100G",
+    "presentation": "100 GRS",
+    "categoryCode": 16,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 509,
+    "name": "MULTI MAP 25 KG",
+    "presentation": "25KG",
+    "categoryCode": 5,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 510,
+    "name": "NPK15-4-23-50KG",
+    "presentation": "50 KGS",
+    "categoryCode": 11,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 511,
+    "name": "TECNO  Z 1KG",
+    "presentation": "KG",
+    "categoryCode": 5,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 512,
+    "name": "TECNOSILIX 60%",
+    "presentation": "50 KGS",
+    "categoryCode": 11,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 513,
+    "name": "AZUFERTIL H10 50 KGS",
+    "presentation": "50 KGS",
+    "categoryCode": 6,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 514,
+    "name": "AGRY GENT PLUS 500GR",
+    "presentation": "500GR",
+    "categoryCode": 8,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 515,
+    "name": "RAINBOW GLIFOSATO 36SL 20LT",
+    "presentation": "20LT",
+    "categoryCode": 3,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 516,
+    "name": "RAINFOSATO 36SL 20L",
+    "presentation": "20LT",
+    "categoryCode": 3,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 517,
+    "name": "PROTIFERT K 1LT",
+    "presentation": "LT",
+    "categoryCode": 6,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 518,
+    "name": "ENTRUST 24SC",
+    "presentation": "UND",
+    "categoryCode": 2,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 519,
+    "name": "PLEO 50EC LT",
+    "presentation": "LT",
+    "categoryCode": 2,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 520,
+    "name": "CUPRIMICINA 44.80 WP 1.25KG",
+    "presentation": "KG",
+    "categoryCode": 4,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 521,
+    "name": "BACSAN 0.24 SL LT",
+    "presentation": "LT",
+    "categoryCode": 4,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 522,
+    "name": "BABOCIDE 2 LB",
+    "presentation": "2LIB",
+    "categoryCode": 2,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 523,
+    "name": "BISAGRA 15 SL 5LT",
+    "presentation": "GALON",
+    "categoryCode": 3,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 524,
+    "name": "SAPINO 48SC 250CC",
+    "presentation": "250CC",
+    "categoryCode": 2,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 525,
+    "name": "SOLUM H20ECO 20LT",
+    "presentation": "20LT",
+    "categoryCode": 14,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 526,
+    "name": "GOTERO AUTO COMPENSADO AZUL",
+    "presentation": "UND",
+    "categoryCode": 9,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 527,
+    "name": "MULCHP/N52\"X1220MTS.C80M.LISO",
+    "presentation": "UND",
+    "categoryCode": 9,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 528,
+    "name": "PILOCATE 36.6 1LT",
+    "presentation": "LT",
+    "categoryCode": 4,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 529,
+    "name": "CODOACTAXAM 20SP",
+    "presentation": "SOBRE",
+    "categoryCode": 2,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 530,
+    "name": "NUTRIMAX DESARROLLO NPK-30-10-10 20KG",
+    "presentation": "UND",
+    "categoryCode": 5,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 531,
+    "name": "AGROMATE 90SP",
+    "presentation": "SOBRE",
+    "categoryCode": 2,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 532,
+    "name": "MERTECT 50SC LT",
+    "presentation": "LT",
+    "categoryCode": 4,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 533,
+    "name": "PEES 25SC LT",
+    "presentation": "LT",
+    "categoryCode": 22,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 534,
+    "name": "COSMO AGUA 20KG",
+    "presentation": "UND",
+    "categoryCode": 13,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 535,
+    "name": "FIPROFOR 20SC LT",
+    "presentation": "LT",
+    "categoryCode": 2,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 536,
+    "name": "NITRATO MAGNESIO",
+    "presentation": "25KG",
+    "categoryCode": 5,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 537,
+    "name": "VENDAVAL 90SP 100GR",
+    "presentation": "SOBRE",
+    "categoryCode": 2,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 538,
+    "name": "NAMPA 20AS 20LT",
+    "presentation": "20LT",
+    "categoryCode": 3,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 539,
+    "name": "ETXAMIN DF 20K",
+    "presentation": "FUNDA",
+    "categoryCode": 21,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 540,
+    "name": "CONFIDOR 70 WG",
+    "presentation": "SOBRE",
+    "categoryCode": 2,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 541,
+    "name": "SULFATO MAGNESIO 25 KG",
+    "presentation": "25KG",
+    "categoryCode": 5,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 542,
+    "name": "BCN DESARROLLO 500GRS",
+    "presentation": "500GR",
+    "categoryCode": 5,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 543,
+    "name": "BCN FLORES 500GRS",
+    "presentation": "500GR",
+    "categoryCode": 5,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 544,
+    "name": "BCN FRUTOS 500GRS",
+    "presentation": "500GR",
+    "categoryCode": 5,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 545,
+    "name": "BCN SUELO 500GRS",
+    "presentation": "500GR",
+    "categoryCode": 5,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 546,
+    "name": "BCN RAICES 25 KG",
+    "presentation": "25KG",
+    "categoryCode": 5,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 547,
+    "name": "TERMITRIP 25 WP  250GRS",
+    "presentation": "250GR",
+    "categoryCode": 2,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 548,
+    "name": "BIOFER ENERGY LT",
+    "presentation": "LT",
+    "categoryCode": 6,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 549,
+    "name": "TUMBAPLAGA 15.9SC LT",
+    "presentation": "LT",
+    "categoryCode": 2,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 550,
+    "name": "BISAGRA 15SL 1 LT",
+    "presentation": "LT",
+    "categoryCode": 3,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 551,
+    "name": "PROTECMAX LT",
+    "presentation": "LT",
+    "categoryCode": 4,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 552,
+    "name": "HILY FERTILIZER 20KG",
+    "presentation": "FUNDA",
+    "categoryCode": 16,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 553,
+    "name": "MANGUERA DE DESCARGA",
+    "presentation": "UND",
+    "categoryCode": 10,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 554,
+    "name": "FITOGUARD FOSFITO POTASIO LT",
+    "presentation": "LT",
+    "categoryCode": 15,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 555,
+    "name": "CURACARB 50SC LT",
+    "presentation": "LT",
+    "categoryCode": 4,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 556,
+    "name": "ARAC LT",
+    "presentation": "LT",
+    "categoryCode": 2,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 557,
+    "name": "BANDEJA 200 HOYOS AGRO",
+    "presentation": "LT",
+    "categoryCode": 17,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 558,
+    "name": "CATOMBE FORTE LT",
+    "presentation": "LT",
+    "categoryCode": 7,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 559,
+    "name": "BORREL 100GR",
+    "presentation": "100 GRS",
+    "categoryCode": 2,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 560,
+    "name": "CINTA DURASLIM 8 MIL 16MM 2600MTS",
+    "presentation": "ROLLOS",
+    "categoryCode": 9,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 561,
+    "name": "BAYFOLAN AMBITION LT",
+    "presentation": "LT",
+    "categoryCode": 6,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 562,
+    "name": "KADABRA LT",
+    "presentation": "LT",
+    "categoryCode": 4,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 563,
+    "name": "OBERON SPEDD 250ML",
+    "presentation": "250CC",
+    "categoryCode": 2,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 564,
+    "name": "FLETE",
+    "presentation": "UND",
+    "categoryCode": 1,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 565,
+    "name": "FULLKOVER ORGANICO LT",
+    "presentation": "LT",
+    "categoryCode": 16,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 566,
+    "name": "FUNGIGRA 50WP KILO",
+    "presentation": "KG",
+    "categoryCode": 16,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 567,
+    "name": "FITOGUARD FOSFITO POTASIO 20LT",
+    "presentation": "20LT",
+    "categoryCode": 15,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 568,
+    "name": "KALYBRIX KG",
+    "presentation": "KG",
+    "categoryCode": 4,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 569,
+    "name": "ALTARIA AC 30 WG 250 GM",
+    "presentation": "200GRS",
+    "categoryCode": 2,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 570,
+    "name": "JORNALERA DRIP 6 MIL",
+    "presentation": "ROLLOS",
+    "categoryCode": 9,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 571,
+    "name": "CINTA GOTEO CAL 8000",
+    "presentation": "ROLLOS",
+    "categoryCode": 9,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 572,
+    "name": "CATOMBE FORTE 5.5 EC  LT",
+    "presentation": "LT",
+    "categoryCode": 7,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 573,
+    "name": "ROLLO /IPA 30X30CM",
+    "presentation": "ROLLOS",
+    "categoryCode": 9,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 574,
+    "name": "NITRATO DE CALCIO SOLAR 25KG",
+    "presentation": "FUNDA",
+    "categoryCode": 5,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 575,
+    "name": "GIBERELINA 10ST",
+    "presentation": "UND",
+    "categoryCode": 22,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 576,
+    "name": "HUMUS 15%",
+    "presentation": "20LT",
+    "categoryCode": 19,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 577,
+    "name": "ACARIMATE 10WP",
+    "presentation": "100 GRS",
+    "categoryCode": 7,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 578,
+    "name": "UNIKEY NPK 15-15-15-SO3 100LB",
+    "presentation": "SACO",
+    "categoryCode": 11,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 579,
+    "name": "MULCHP/N  33X33 CM",
+    "presentation": "ROLLOS",
+    "categoryCode": 9,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 580,
+    "name": "OXAMZELL 24SL LT",
+    "presentation": "LT",
+    "categoryCode": 21,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 581,
+    "name": "VIOLENTO 20SL LT",
+    "presentation": "LT",
+    "categoryCode": 3,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 582,
+    "name": "CASIO 50SC 500ML",
+    "presentation": "500CC",
+    "categoryCode": 4,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 583,
+    "name": "ALGATERRA NPK 20KG",
+    "presentation": "UND",
+    "categoryCode": 16,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 584,
+    "name": "ZINCOFERTIL FOLIAR KG",
+    "presentation": "KG",
+    "categoryCode": 6,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 585,
+    "name": "PROTEX LT",
+    "presentation": "LT",
+    "categoryCode": 15,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 586,
+    "name": "SALUD LT",
+    "presentation": "LT",
+    "categoryCode": 15,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 587,
+    "name": "jornalera pulv motorizado 20lt",
+    "presentation": "UND",
+    "categoryCode": 10,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 588,
+    "name": "SANIQUAT 100 LT",
+    "presentation": "LT",
+    "categoryCode": 8,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 589,
+    "name": "MONBAND BALANCE NPK 18-18-18 +10KG",
+    "presentation": "10KG",
+    "categoryCode": 5,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 590,
+    "name": "FERSAN MICRO MIX 25LB",
+    "presentation": "25LIBS",
+    "categoryCode": 16,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 591,
+    "name": "FASINATE 15SL LT",
+    "presentation": "LT",
+    "categoryCode": 3,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 592,
+    "name": "HAIFA SOP 0-0-51 25KG",
+    "presentation": "25KG",
+    "categoryCode": 5,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 593,
+    "name": "METROPOL.32.5SC LT",
+    "presentation": "LT",
+    "categoryCode": 4,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 594,
+    "name": "INBIO OH LT",
+    "presentation": "LT",
+    "categoryCode": 2,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 595,
+    "name": "WOPROCARB 50 LT",
+    "presentation": "LT",
+    "categoryCode": 4,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 596,
+    "name": "TEL CROP AZOTEB 50 SC (LITRO)",
+    "presentation": "LT",
+    "categoryCode": 16,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 597,
+    "name": "TEL CROP PROPAMOCARB",
+    "presentation": "LT",
+    "categoryCode": 16,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 598,
+    "name": "TEL CROP DIAZINON 50% EC",
+    "presentation": "LT",
+    "categoryCode": 16,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 599,
+    "name": "GIBERELIC ACID 10 SP (GIBERELINA)",
+    "presentation": "SOBRE",
+    "categoryCode": 22,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 600,
+    "name": "NITRATO DE CALCIO DE 25 KG",
+    "presentation": "25KG",
+    "categoryCode": 5,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 601,
+    "name": "20-5-20",
+    "presentation": "FUNDA",
+    "categoryCode": 11,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 602,
+    "name": "NPK 15-5-30+1MG (TF) 100 LB",
+    "presentation": "100LIB",
+    "categoryCode": 16,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 603,
+    "name": "JMD DROPRAIN 10 CM 2000 / 7M",
+    "presentation": "UND",
+    "categoryCode": 9,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 604,
+    "name": "BIOFERT CABZN",
+    "presentation": "LT",
+    "categoryCode": 6,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 605,
+    "name": "MALUKO EXTRA 20 SL 5L",
+    "presentation": "UND",
+    "categoryCode": 16,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 606,
+    "name": "PIMIENTO HIBRIDO ARUBA F1 S/5KS",
+    "presentation": "S/5KS",
+    "categoryCode": 12,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 607,
+    "name": "TECNOHUMAT 80%",
+    "presentation": "25KG",
+    "categoryCode": 11,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 608,
+    "name": "TEL CROP CONTROL 30SL  LT",
+    "presentation": "LT",
+    "categoryCode": 2,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 609,
+    "name": "PARAQUAT 20SL 20LT",
+    "presentation": "UND",
+    "categoryCode": 1,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 610,
+    "name": "BANDEJA 32 HOYOS",
+    "presentation": "UND",
+    "categoryCode": 17,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 611,
+    "name": "GEMINI 288 HOYOS",
+    "presentation": "UND",
+    "categoryCode": 17,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 612,
+    "name": "RAINBOW MATALAXIL 25WP  1 KG",
+    "presentation": "KG",
+    "categoryCode": 4,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 613,
+    "name": "FRU- BELLET LT",
+    "presentation": "LT",
+    "categoryCode": 6,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 614,
+    "name": "TOMATE TAJUMULCO 1000 SM",
+    "presentation": "SOBRE",
+    "categoryCode": 12,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 615,
+    "name": "CILANTRO ROMERO 400GRS",
+    "presentation": "SOBRE",
+    "categoryCode": 12,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 616,
+    "name": "FUETE 20SC LT",
+    "presentation": "LT",
+    "categoryCode": 16,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 617,
+    "name": "MANCONIL 72WP 500GM",
+    "presentation": "500GR",
+    "categoryCode": 4,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 618,
+    "name": "HAIFA CAL GG 25KG NITRATO CALCIO",
+    "presentation": "25KG",
+    "categoryCode": 5,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 619,
+    "name": "REVUS OPT  44SC LT",
+    "presentation": "LT",
+    "categoryCode": 4,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 620,
+    "name": "CODASAL PREMIUM (5LT)",
+    "presentation": "5LT",
+    "categoryCode": 1,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 621,
+    "name": "TUQUAT  20SL LT",
+    "presentation": "LT",
+    "categoryCode": 3,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 622,
+    "name": "PROGREEN LT",
+    "presentation": "LT",
+    "categoryCode": 4,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 623,
+    "name": "PENDIMENTALINA 10LT",
+    "presentation": "GALON",
+    "categoryCode": 3,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 624,
+    "name": "CONECTOR INICIAL TUBO /MANG",
+    "presentation": "UND",
+    "categoryCode": 9,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 625,
+    "name": "TIGUAN 56SL LT",
+    "presentation": "LT",
+    "categoryCode": 4,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 626,
+    "name": "BROLUZ 1.8EC LT",
+    "presentation": "LT",
+    "categoryCode": 7,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 627,
+    "name": "QUIMERA 25SC LT",
+    "presentation": "LT",
+    "categoryCode": 4,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 628,
+    "name": "FERTISAL 20LT",
+    "presentation": "20LT",
+    "categoryCode": 6,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 629,
+    "name": "INBIO OREK PLUS LT",
+    "presentation": "LT",
+    "categoryCode": 2,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 630,
+    "name": "REPARACION DE EQUIPOS",
+    "presentation": "UND",
+    "categoryCode": 1,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 631,
+    "name": "MERCENARIO 18SL 5 LT",
+    "presentation": "5LT",
+    "categoryCode": 3,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 632,
+    "name": "STARCHLOR 48CS LT",
+    "presentation": "LT",
+    "categoryCode": 3,
+    "manufacturerCode": 1
+  },
+  {
+    "id": 633,
+    "name": "SAETA 0.5KG",
+    "presentation": "SOBRE",
+    "categoryCode": 6,
+    "manufacturerCode": 1
+  }
+]
