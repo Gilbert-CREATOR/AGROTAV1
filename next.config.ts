@@ -1,16 +1,17 @@
+
 import type { NextConfig } from "next";
 
 const isGitHubPages = process.env.GITHUB_PAGES === "true";
 
 const nextConfig: NextConfig = {
-  output: "export",
-  basePath: isGitHubPages ? "/AGROTAV1" : "",
-  trailingSlash: true,
+  output: isGitHubPages ? "export" : undefined,
+  basePath: isGitHubPages ? "/AGROTAV1" : undefined,
+  trailingSlash: isGitHubPages,
   images: {
-    unoptimized: true,
+    unoptimized: isGitHubPages,
   },
-  cacheComponents: true,
-  partialPrefetching: true,
+  cacheComponents: !isGitHubPages,
+  partialPrefetching: !isGitHubPages,
   allowedDevOrigins: ["192.168.18.29"],
 };
 
