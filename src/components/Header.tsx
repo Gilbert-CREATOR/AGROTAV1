@@ -1,4 +1,3 @@
-import { assetPath } from "@/utils/assetPath";
 "use client";
 
 import { assetPath } from "@/utils/assetPath";
@@ -7,7 +6,6 @@ import Link from "next/link";
 import { useState } from "react";
 import { usePathname } from "next/navigation";
 import { buildWhatsAppUrl } from "@/utils/whatsapp";
-
 const links = [
   { href: "/", label: "Inicio" },
   { href: "/nosotros", label: "Nosotros" },
